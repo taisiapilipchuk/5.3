@@ -1,0 +1,17 @@
+.hero {
+  padding: 60px 0 0;
+}
+
+.hero__heading {
+  font-family: "Ardeco", "Arial", sans-serif;
+  font-size: 70px;
+  line-height: 70px;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin: 0 auto;
+}
+
+.hero__image {
+  margin: 48px 0 0;
+  width: 100%;
+}
